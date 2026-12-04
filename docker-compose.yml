@@ -7,7 +7,7 @@ services:
       - 8080:8080
 
   redis:
-    image: redis:8.10.3-trixie
+    image: redis:8.12.0-trixie
     ports:
       - 6379
     volumes:
