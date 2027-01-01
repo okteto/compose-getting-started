@@ -1,4 +1,4 @@
-FROM python:3.15.2-trixie AS dev
+FROM python:3.15.3-trixie AS dev
 
 WORKDIR /usr/src/app
 COPY requirements.txt .
@@ -6,7 +6,7 @@ RUN --mount=type=cache,target=/root/.cache/pip \
     pip install -r requirements.txt
 COPY . .
 
-FROM python:3.15.2-slim-trixie AS prod
+FROM python:3.15.3-slim-trixie AS prod
 
 WORKDIR /usr/src/app
 COPY requirements.txt .
